@@ -1,0 +1,38 @@
+# Windows-specific files
+[Db]b
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET / C# Build Outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+publish/
+
+# .NET Secrets and configuration
+appsettings.Development.json
+usersecrets.json
+
+# Next.js / Node.js
+node_modules/
+.next/
+out/
+build/
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Docker / Podman
+.dockerignore

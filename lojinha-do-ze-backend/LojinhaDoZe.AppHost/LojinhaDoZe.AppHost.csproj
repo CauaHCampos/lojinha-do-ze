@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.3.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>2502c0cd-23dd-453c-95b0-9aca61e3f353</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.3.0" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="9.3.0" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="9.3.0" />
+    <PackageReference Include="Aspire.Hosting.NodeJs" Version="9.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\usuario-api\usuario.api\usuario.api.csproj" />
+    <ProjectReference Include="..\produto-api\produto.api\produto.api.csproj" />
+    <ProjectReference Include="..\pagamento-api\pagamento.api\pagamento.api.csproj" />
+    <ProjectReference Include="..\pedido-api\pedido.api\pedido.api.csproj" />
+    <ProjectReference Include="..\LojinhaDoZe.Gateway\LojinhaDoZe.Gateway.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,58 @@
+import { Product } from "@/services/types";
+
+export const mockProducts: Product[] = [
+  {
+    id: 1,
+    nome: "Café Torrado do Zé 500g",
+    descricao: "Café gourmet artesanal cultivado em Minas Gerais, com notas de chocolate e caramelo.",
+    preco: 24.9,
+    quantidadeEstoque: 150,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    id: 2,
+    nome: "Mel Silvestre Silvestre 300g",
+    descricao: "Mel 100% puro e orgânico, colhido de abelhas nativas em flores silvestres.",
+    preco: 18.5,
+    quantidadeEstoque: 80,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    id: 3,
+    nome: "Cerveja IPA do Zé 500ml",
+    descricao: "Cerveja artesanal estilo India Pale Ale com lúpulos selecionados e aroma frutado intenso.",
+    preco: 14.9,
+    quantidadeEstoque: 200,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    id: 4,
+    nome: "Queijo Minas Curado 400g",
+    descricao: "Queijo meia cura artesanal produzido na Serra da Canastra com maturação especial.",
+    preco: 32.0,
+    quantidadeEstoque: 45,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    id: 5,
+    nome: "Geleia de Pimenta Defumada 240g",
+    descricao: "Geleia artesanal agridoce de pimenta dedo-de-moça com toque sutil de fumaça líquida.",
+    preco: 16.9,
+    quantidadeEstoque: 120,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80",
+  },
+  {
+    id: 6,
+    nome: "Doce de Leite Cremoso 400g",
+    descricao: "Doce de leite tradicional mineiro, cozido lentamente a lenha, textura aveludada única.",
+    preco: 19.9,
+    quantidadeEstoque: 90,
+    ativo: true,
+    image: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=400&q=80",
+  },
+];
